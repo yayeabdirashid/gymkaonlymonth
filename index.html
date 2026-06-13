@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gym 24 Days</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">24-Day Training Cycle</p>
+        <h1>Gym 24 Days</h1>
+      </div>
+      <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle theme" title="Toggle theme">
+        <span id="themeIcon">D</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="dashboard">
+        <article class="stat-card">
+          <span>Overall Progress</span>
+          <strong id="overallPercent">0%</strong>
+          <div class="progress-track"><div id="overallBar" class="progress-fill"></div></div>
+        </article>
+        <article class="stat-card">
+          <span>Completed Days</span>
+          <strong><span id="completedDays">0</span>/24</strong>
+          <div class="progress-track"><div id="daysBar" class="progress-fill alt"></div></div>
+        </article>
+        <article class="stat-card">
+          <span>Streak Counter</span>
+          <strong id="streakCount">0 days</strong>
+          <p id="badgeText" class="badge">Start Day 1</p>
+        </article>
+      </section>
+
+      <section class="controls glass">
+        <label for="daySelector">
+          Day Selector
+          <select id="daySelector"></select>
+        </label>
+        <label for="exerciseSearch">
+          Search Exercise
+          <input id="exerciseSearch" type="search" placeholder="Search exercise name">
+        </label>
+        <button id="resetButton" class="danger-button" type="button">Reset Progress</button>
+      </section>
+
+      <section class="main-calendar glass">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Main View</p>
+            <h2>Calendar Progress View</h2>
+          </div>
+          <p class="muted">Select any day from 1-24</p>
+        </div>
+        <div id="calendarGrid" class="calendar-grid"></div>
+      </section>
+
+      <section class="workout-grid">
+        <article class="workout-card glass">
+          <div class="workout-header">
+            <div>
+              <p id="dayLabel" class="eyebrow">Day 1</p>
+              <h2 id="workoutTitle">Montag - Chest</h2>
+              <p id="setInfo" class="muted">All is 4 reps x 8 - 10set.</p>
+            </div>
+            <label class="complete-toggle">
+              <input id="dailyComplete" type="checkbox">
+              <span>Daily Complete</span>
+            </label>
+          </div>
+
+          <div id="completionBadge" class="completion-badge">In Progress</div>
+          <div id="exerciseList" class="exercise-list"></div>
+        </article>
+
+        <aside class="media-panel glass">
+          <div class="media-header">
+            <div>
+              <p class="eyebrow">Video</p>
+              <h2 id="videoTitle">Chest</h2>
+            </div>
+            <a id="watchButton" class="watch-button" href="#" target="_blank" rel="noopener">Watch on YouTube</a>
+          </div>
+          <div class="video-frame">
+            <iframe id="videoEmbed" title="Workout video" src="" allowfullscreen></iframe>
+          </div>
+          <div id="videoButtons" class="video-buttons"></div>
+        </aside>
+      </section>
+
+      <section class="stats-calendar">
+        <article class="stats-panel glass">
+          <h2>Statistics Panel</h2>
+          <dl>
+            <div><dt>Total Exercises</dt><dd id="totalExercises">0</dd></div>
+            <div><dt>Checked Exercises</dt><dd id="checkedExercises">0</dd></div>
+            <div><dt>Current Day Progress</dt><dd id="currentDayProgress">0%</dd></div>
+          </dl>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
